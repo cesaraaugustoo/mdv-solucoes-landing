@@ -32,7 +32,7 @@ export const BENEFITS = [
   {
     icon: 'TrendingDown',
     title: 'As Menores Taxas do Mercado',
-    description: 'Consignado CLT com taxas a partir de 1,29% a.m. Parcelas que realmente cabem no bolso.',
+    description: 'Consignado CLT com as melhores taxas do mercado. Parcelas que cabem no seu bolso.',
     gradient: 'from-violet-500 to-violet-700',
     glow: 'rgba(139,92,246,0.25)',
   },

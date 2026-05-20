@@ -93,8 +93,8 @@ function FinancialCard() {
         {/* Row info */}
         <div className="grid grid-cols-2 gap-3 mb-5">
           <div className="p-3 rounded-2xl bg-white/5">
-            <p className="text-white/50 text-[11px] mb-1">Taxa a partir de</p>
-            <p className="text-white font-bold text-base">1,29% a.m.</p>
+            <p className="text-white/50 text-[11px] mb-1">Melhores taxas</p>
+            <p className="text-white font-bold text-base">do mercado</p>
           </div>
           <div className="p-3 rounded-2xl bg-white/5">
             <p className="text-white/50 text-[11px] mb-1">Prazo até</p>
@@ -152,7 +152,7 @@ function FinancialCard() {
 
 // ─── Hero ─────────────────────────────────────────────────────────────────────
 const FEATURES = [
-  'Taxa a partir de 1,29% ao mês',
+  'As melhores taxas do mercado',
   'Dinheiro na conta em até 24 horas',
   'Sem consulta ao SPC/Serasa',
   'Processo 100% digital e seguro',

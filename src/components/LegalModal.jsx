@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, Shield, FileText, ChevronRight } from 'lucide-react';
+import { X, Shield, FileText, ChevronRight, BookOpen } from 'lucide-react';
 
 // ─── Content ──────────────────────────────────────────────────────────────────
 
@@ -128,6 +128,42 @@ const TERMS_CONTENT = {
   ],
 };
 
+const LGPD_CONTENT = {
+  title: 'Cartilha LGPD',
+  icon: BookOpen,
+  updated: 'Lei nº 13.709/2018',
+  sections: [
+    {
+      heading: null,
+      body: 'Bem-vindo à MDV Soluções, sua parceira confiável em soluções financeiras. Em conformidade com as diretrizes estabelecidas pela Lei Geral de Proteção de Dados (LGPD), estamos comprometidos em proteger a sua privacidade e garantir a segurança dos seus dados pessoais.',
+    },
+    {
+      heading: 'O que é a LGPD?',
+      body: 'A LGPD, Lei nº 13.709/2018, estabelece regras claras sobre a coleta, armazenamento, processamento e compartilhamento de informações pessoais, garantindo que seus direitos como titular de dados sejam respeitados em todas as interações conosco.',
+    },
+    {
+      heading: 'Transparência e Confiança',
+      body: 'Na MDV Soluções, valorizamos a transparência e a confiança, e estamos empenhados em fornecer total clareza sobre como seus dados são utilizados. Nossa Política de Privacidade detalha os tipos de informações que coletamos, como as utilizamos e os seus direitos em relação aos seus dados pessoais.',
+    },
+    {
+      heading: 'Ao Utilizar Nossos Serviços',
+      body: 'Ao utilizar nossos serviços, você concorda com as práticas descritas em nossa Política de Privacidade. Estamos à disposição para esclarecer quaisquer dúvidas que você possa ter sobre como lidamos com suas informações.',
+    },
+    {
+      heading: 'Nosso Compromisso',
+      body: 'A MDV Soluções está comprometida em proteger sua privacidade e garantir o cumprimento das disposições da LGPD. Agradecemos a confiança depositada em nossa empresa ao escolher nossos serviços para suas necessidades financeiras.\n\nSeja bem-vindo à MDV Soluções, onde segurança, transparência e credibilidade vêm em primeiro lugar.',
+    },
+    {
+      heading: 'Quem Somos',
+      body: 'Como correspondente bancário parceiro de diversas instituições financeiras, a MDV Soluções atua oferecendo soluções de crédito com agilidade, segurança e atendimento especializado. Trabalhamos com produtos financeiros voltados para aposentados e pensionistas do INSS, servidores públicos, trabalhadores CLT e demais perfis elegíveis, oferecendo modalidades como empréstimo consignado, crédito pessoal, refinanciamento, portabilidade e outros serviços financeiros.',
+    },
+    {
+      heading: 'Nossa Estrutura',
+      body: 'Com uma estrutura moderna e uma equipe altamente capacitada, a MDV Soluções busca entregar as melhores oportunidades de crédito, sempre pautada pela transparência, credibilidade e confiança em cada atendimento.',
+    },
+  ],
+};
+
 // ─── Section renderers ────────────────────────────────────────────────────────
 
 function Section({ section }) {
@@ -219,7 +255,7 @@ const modalVariants = {
 };
 
 export default function LegalModal({ isOpen, onClose, type }) {
-  const content = type === 'privacy' ? PRIVACY_CONTENT : TERMS_CONTENT;
+  const content = type === 'privacy' ? PRIVACY_CONTENT : type === 'lgpd' ? LGPD_CONTENT : TERMS_CONTENT;
   const Icon = content?.icon;
 
   // ESC to close

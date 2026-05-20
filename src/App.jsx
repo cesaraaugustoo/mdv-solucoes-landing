@@ -8,6 +8,7 @@ import Testimonials from './sections/Testimonials';
 import FAQ from './sections/FAQ';
 import FinalCTA from './sections/FinalCTA';
 import Footer from './sections/Footer';
+import LGPDSection from './sections/LGPDSection';
 
 export default function App() {
   return (
@@ -22,6 +23,7 @@ export default function App() {
         <FAQ />
         <FinalCTA />
       </main>
+      <LGPDSection />
       <Footer />
       <FloatingWhatsApp />
     </div>

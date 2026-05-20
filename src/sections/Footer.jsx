@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Phone, Mail, MapPin, Instagram, Facebook, Linkedin, ExternalLink } from 'lucide-react';
+import { Phone, Mail, MapPin, Instagram, Facebook, Linkedin, ExternalLink, Briefcase } from 'lucide-react';
 import { WHATSAPP_URL } from '../data';
 import LegalModal from '../components/LegalModal';
 
@@ -19,13 +19,11 @@ const FOOTER_LINKS = {
   Institucional: [
     { label: 'Política de Privacidade', modal: 'privacy' },
     { label: 'Termos de Uso', modal: 'terms' },
-    { label: 'LGPD', href: '#' },
-    { label: 'Compliance', href: '#' },
   ],
 };
 
 const SOCIAL = [
-  { Icon: Instagram, label: 'Instagram', href: '#' },
+  { Icon: Instagram, label: 'Instagram', href: 'https://www.instagram.com/mdv.solucoes?igsh=MWNncHRsOGJrcXp6dw==' },
   { Icon: Facebook, label: 'Facebook', href: '#' },
   { Icon: Linkedin, label: 'LinkedIn', href: '#' },
 ];
@@ -169,12 +167,34 @@ export default function Footer() {
                   key={label}
                   href={href}
                   aria-label={label}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="w-9 h-9 rounded-xl bg-white/5 hover:bg-white/12 border border-white/5 hover:border-white/10 flex items-center justify-center text-white/50 hover:text-white transition-all duration-200"
                 >
                   <Icon size={15} />
                 </a>
               ))}
             </div>
+          </div>
+
+          {/* Trabalhe Conosco */}
+          <div className="py-6 border-t border-white/6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div className="flex items-center gap-3">
+              <div className="w-8 h-8 rounded-lg bg-[#2563EB]/20 flex items-center justify-center flex-shrink-0">
+                <Briefcase size={15} className="text-[#2563EB]" />
+              </div>
+              <div>
+                <p className="text-white/80 text-sm font-semibold">Trabalhe Conosco</p>
+                <p className="text-white/35 text-xs">Faça parte do nosso time</p>
+              </div>
+            </div>
+            <a
+              href="mailto:rh@mdvsolucoes.com.br"
+              className="inline-flex items-center gap-2 px-5 py-2 rounded-xl bg-[#2563EB]/15 hover:bg-[#2563EB]/30 border border-[#2563EB]/25 hover:border-[#2563EB]/50 text-[#2563EB] text-sm font-semibold transition-all duration-200"
+            >
+              <Mail size={14} />
+              rh@mdvsolucoes.com.br
+            </a>
           </div>
 
           {/* Legal disclaimer */}
