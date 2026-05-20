@@ -16,8 +16,8 @@ const FOOTER_LINKS = {
     { label: 'Documentos Necessários', href: '#faq' },
   ],
   Institucional: [
-    { label: 'Política de Privacidade', href: '#' },
-    { label: 'Termos de Uso', href: '#' },
+    { label: 'Política de Privacidade', href: '/politica-de-privacidade.pdf', target: '_blank' },
+    { label: 'Termos de Uso', href: '/termos-de-uso.pdf', target: '_blank' },
     { label: 'LGPD', href: '#' },
     { label: 'Compliance', href: '#' },
   ],
@@ -106,6 +106,8 @@ export default function Footer() {
                   <li key={link.label}>
                     <a
                       href={link.href}
+                      target={link.target || '_self'}
+                      rel={link.target === '_blank' ? 'noopener noreferrer' : undefined}
                       className="text-white/40 hover:text-white text-sm transition-colors duration-200 hover:translate-x-0.5 inline-block"
                     >
                       {link.label}
