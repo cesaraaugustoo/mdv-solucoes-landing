@@ -36,7 +36,7 @@ function Logo() {
       <img
         src="/LOGO.png"
         alt="MDV Soluções"
-        className="h-10 w-auto object-contain opacity-90"
+        className="h-12 w-auto object-contain opacity-90"
       />
     </div>
   );
