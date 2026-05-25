@@ -18,7 +18,7 @@ function Logo() {
       <img
         src="/LOGO.png"
         alt="MDV Soluções"
-        className="h-16 w-auto object-contain transition-opacity duration-200 group-hover:opacity-90"
+        className="h-[76.8px] w-auto object-contain transition-opacity duration-200 group-hover:opacity-90"
       />
     </a>
   );

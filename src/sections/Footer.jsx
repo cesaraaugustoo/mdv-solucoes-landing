@@ -31,11 +31,14 @@ const SOCIAL = [
 function Logo() {
   return (
     <div className="flex items-center">
-      <img
-        src="/LOGO.png"
-        alt="MDV Soluções"
-        className="h-14 w-auto object-contain opacity-90"
-      />
+      <div className="relative">
+        <div className="absolute inset-0 bg-white rounded-xl shadow-lg" />
+        <img
+          src="/LOGO.png"
+          alt="MDV Soluções"
+          className="relative h-[67.2px] w-auto object-contain opacity-90"
+        />
+      </div>
     </div>
   );
 }
