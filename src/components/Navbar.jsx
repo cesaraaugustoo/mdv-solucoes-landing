@@ -75,7 +75,7 @@ export default function Navbar() {
                 href={WHATSAPP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                variant="ghost"
+                variant="whatsapp"
                 size="sm"
               >
                 <Phone size={14} />
