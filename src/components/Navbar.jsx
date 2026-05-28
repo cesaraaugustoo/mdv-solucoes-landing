@@ -1,8 +1,9 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, Phone } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import Button from './Button';
 import { WHATSAPP_URL } from '../data';
+import WhatsAppIcon from './WhatsAppIcon';
 
 const NAV_LINKS = [
   { label: 'Benefícios', href: '#beneficios' },
@@ -78,7 +79,7 @@ export default function Navbar() {
                 variant="whatsapp"
                 size="sm"
               >
-                <Phone size={14} />
+                <WhatsAppIcon size={14} />
                 WhatsApp
               </Button>
               <Button href="#simulacao" variant="gold" size="sm">
@@ -153,7 +154,7 @@ export default function Navbar() {
                     size="md"
                     className="w-full"
                   >
-                    <Phone size={18} />
+                    <WhatsAppIcon size={18} />
                     Falar no WhatsApp
                   </Button>
                   <Button

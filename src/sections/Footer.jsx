@@ -1,6 +1,7 @@
 import { useState } from 'react';
-import { Phone, Mail, MapPin, Instagram, Facebook, Linkedin, ExternalLink, Briefcase } from 'lucide-react';
+import { Mail, MapPin, Instagram, Facebook, Linkedin, ExternalLink, Briefcase } from 'lucide-react';
 import { WHATSAPP_URL } from '../data';
+import WhatsAppIcon from '../components/WhatsAppIcon';
 import LegalModal from '../components/LegalModal';
 
 const FOOTER_LINKS = {
@@ -86,7 +87,7 @@ export default function Footer() {
                   className="flex items-center gap-3 text-white/45 hover:text-white text-sm transition-colors group"
                 >
                   <div className="w-8 h-8 rounded-lg bg-white/5 group-hover:bg-[#25D366]/20 flex items-center justify-center transition-colors flex-shrink-0">
-                    <Phone size={14} />
+                    <WhatsAppIcon size={14} />
                   </div>
                   (31) 97510-6562
                 </a>

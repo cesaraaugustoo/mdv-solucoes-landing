@@ -1,5 +1,6 @@
 import { motion, useScroll, useTransform } from 'framer-motion';
-import { ArrowRight, CheckCircle, Shield, Zap, Star, Phone, TrendingUp } from 'lucide-react';
+import { ArrowRight, CheckCircle, Shield, Zap, Star, TrendingUp } from 'lucide-react';
+import WhatsAppIcon from '../components/WhatsAppIcon';
 import { useRef } from 'react';
 import Button from '../components/Button';
 import { WHATSAPP_URL } from '../data';
@@ -243,7 +244,7 @@ export default function Hero() {
                 variant="whatsapp"
                 size="lg"
               >
-                <Phone size={20} />
+                <WhatsAppIcon size={20} />
                 Falar no WhatsApp
               </Button>
             </motion.div>

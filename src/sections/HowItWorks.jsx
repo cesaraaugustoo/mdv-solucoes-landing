@@ -3,7 +3,7 @@ import { Calculator, FileText, Search, CheckCircle } from 'lucide-react';
 import { STEPS } from '../data';
 import Button from '../components/Button';
 import { WHATSAPP_URL } from '../data';
-import { Phone } from 'lucide-react';
+import WhatsAppIcon from '../components/WhatsAppIcon';
 
 const ICON_MAP = { Calculator, FileText, Search, CheckCircle };
 
@@ -128,7 +128,7 @@ export default function HowItWorks() {
               variant="secondary"
               size="lg"
             >
-              <Phone size={18} />
+              <WhatsAppIcon size={18} />
               Falar com Especialista
             </Button>
           </div>
